@@ -1,5 +1,8 @@
 # Washroom Caretaker (working title)
 
+<img src="screen_v4_normal.png" alt="Washroom Caretaker simulation dashboard in normal state, using sample data" width="620">
+
+The screenshot is the **simulated dashboard**, not proof of a live hardware deployment. For a checked local example, start with the without-hardware workflow below.
 A small washroom node that senses, decides and acts by itself, checks that its action worked, explains why,
 and lets a caretaker change its rules in plain words with no internet.
 
